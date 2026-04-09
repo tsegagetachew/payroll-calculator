@@ -8,7 +8,7 @@ public class payroll_calculator {
         Scanner scan = new Scanner(System.in);
 
         System.out.print("Enter your name: ");
-        String name = scan.next();
+        String name = scan.nextLine();
 
         System.out.print(" Enter hours worked: ");
         float hoursWorked = scan.nextFloat();
